@@ -1,0 +1,29 @@
+.boxes {
+    height: 200px;
+    width: 200px;
+}
+
+#box1 {
+    padding: 20x;
+    border: 10px solid black;
+    background-color: lightgray;
+}
+
+#box2 {
+    border-top: 20px;
+    border-bottom: 20px;
+    border-left: 10px;
+    border-right: 10px;
+    background-color: maroon;
+    margin-left: 220px;
+}
+
+#box3 {
+    border: 10px;
+    background-color: navy;
+    margin-left: 420px;
+}
+
+p {
+    margin: 0;
+}
